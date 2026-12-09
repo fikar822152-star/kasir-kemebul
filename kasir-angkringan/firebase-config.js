@@ -1,16 +1,17 @@
-/*
-  MODE LOKAL (default): biarkan "null" -> data hanya tersimpan di HP ini.
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
 
-  MODE SINKRON ANTAR HP: ganti null dengan firebaseConfig dari Firebase Console
-  (lihat PANDUAN.md bagian B). Contoh bentuknya:
+// Your web app's Firebase configuration
+const firebaseConfig = {
+  apiKey: "AIzaSyDTjlQ4a4uBWhLP4v6wBjaN_im6CiCSIkg",
+  authDomain: "kasir-kemebul.firebaseapp.com",
+  projectId: "kasir-kemebul",
+  storageBucket: "kasir-kemebul.firebasestorage.app",
+  messagingSenderId: "119425070179",
+  appId: "1:119425070179:web:f850f50f2f7ad02170b456"
+};
 
-  window.FIREBASE_CONFIG = {
-    apiKey: "AIza....",
-    authDomain: "nama-proyek.firebaseapp.com",
-    projectId: "nama-proyek",
-    storageBucket: "nama-proyek.appspot.com",
-    messagingSenderId: "1234567890",
-    appId: "1:1234567890:web:abcdef"
-  };
-*/
-window.FIREBASE_CONFIG = null;
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
